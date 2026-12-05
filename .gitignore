@@ -1,0 +1,29 @@
+# IDE / Editor configuration
+.idea/
+.vscode/
+.claude/
+*.iml
+
+# Frontend dependencies and builds
+**/node_modules/
+**/dist/
+**/build/
+*.log
+.npm/
+
+# Backend dependencies and builds
+**/target/
+*.class
+
+# Environment files
+.env
+.env.local
+
+# Archives and compressed files
+*.zip
+*.tar
+*.gz
+
+# Operating System files
+.DS_Store
+Thumbs.db
